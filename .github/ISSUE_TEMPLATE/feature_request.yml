@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a focused API or testing improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem or use case
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and how it can be tested
+    validations:
+      required: true
+  - type: checkboxes
+    id: limitations
+    attributes:
+      label: Data and intended use
+      options:
+        - label: Proposal uses fictional data and does not present this demo as financial advice or a real valuation.
+          required: true
